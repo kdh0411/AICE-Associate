@@ -5,3 +5,5 @@ AICE Associate 샘플문항*/
 # Generated practice files
 01_Pandas/*.csv
 01_Pandas/high_score
+# ZIP files
+*.zip
